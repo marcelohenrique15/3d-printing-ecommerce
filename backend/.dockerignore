@@ -1,0 +1,9 @@
+# Repositório
+tests/
+.gitignore
+README.md
+.env
+
+# Python
+__pycache__/
+venv/
