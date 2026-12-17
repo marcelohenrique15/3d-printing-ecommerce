@@ -6,6 +6,8 @@ from sqlalchemy import pool
 from alembic import context
 
 from app.shared.base_model import Base
+from app.modules.users.models import User   # noqa: F401
+
 from app.core.config.settings import settings
 
 # this is the Alembic Config object, which provides
